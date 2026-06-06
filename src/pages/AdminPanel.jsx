@@ -455,7 +455,7 @@ export default function AdminPanel() {
                 <div className="space-y-3">
                   {products.map((product) => (
                     <div key={product.id} className="bg-white rounded-xl shadow-card border border-brand-100 p-4 flex gap-4 items-center">
-                      <img src={product.image} alt={product.name} className={`w-16 h-16 object-cover rounded-xl flex-shrink-0 ${product.agotado ? 'grayscale opacity-50' : ''}`} />
+                      <img src={product.image} alt={product.name} className={`w-16 h-16 object-cover rounded-xl shrink-0 ${product.agotado ? 'grayscale opacity-50' : ''}`} />
                       <div className="flex-1 min-w-0">
                         <p className={`font-semibold ${product.agotado ? 'text-gray-400' : 'text-gray-800'}`}>{product.name}</p>
                         <div className="flex items-center gap-2 mt-0.5">
@@ -478,7 +478,7 @@ export default function AdminPanel() {
                             disabled={togglingAgotado === product.id}
                             className={`relative inline-flex h-5 w-9 items-center rounded-full transition-colors ${product.agotado ? 'bg-red-300' : 'bg-green-300'}`}
                           >
-                            <span className={`inline-block h-3.5 w-3.5 transform rounded-full bg-white shadow-sm transition ${product.agotado ? 'translate-x-1' : 'translate-x-[18px]'}`} />
+                            <span className={`inline-block h-3.5 w-3.5 transform rounded-full bg-white shadow-sm transition ${product.agotado ? 'translate-x-1' : 'translate-x-4.5'}`} />
                           </button>
                           <span className={`ml-2 text-xs font-medium ${product.agotado ? 'text-red-400' : 'text-green-500'}`}>
                             {product.agotado ? 'Agotado' : 'Disponible'}
@@ -527,7 +527,7 @@ export default function AdminPanel() {
                 <div className="space-y-3">
                   {categories.map((cat) => (
                     <div key={cat.id} className="bg-white rounded-xl shadow-card border border-brand-100 p-4 flex items-center gap-4">
-                      {cat.image && <img src={cat.image} alt={cat.name} className="w-14 h-14 object-cover rounded-xl flex-shrink-0" />}
+                      {cat.image && <img src={cat.image} alt={cat.name} className="w-14 h-14 object-cover rounded-xl shrink-0" />}
                       <div className="flex-1 min-w-0">
                         <p className="font-semibold text-gray-800">{cat.name}</p>
                         <p className="text-xs text-gray-400">/{cat.slug}</p>
@@ -569,7 +569,7 @@ export default function AdminPanel() {
                   {profiles.map((profile) => (
                     <div key={profile.id} className="bg-white rounded-xl shadow-card border border-brand-100 p-4">
                       <div className="flex items-center gap-3">
-                        <div className="w-10 h-10 rounded-full bg-brand-100 flex items-center justify-center flex-shrink-0">
+                        <div className="w-10 h-10 rounded-full bg-brand-100 flex items-center justify-center shrink-0">
                           <HiUser className="text-brand-500" />
                         </div>
                         <div className="flex-1 min-w-0">
